@@ -1,6 +1,6 @@
 <h1 align="center">gitplots</h1>
 
-<p align="center"><b>Windows · PowerShell · Homelab · Local-first tools · Check-before-you-run security</b></p>
+<p align="center"><b>Windows · Linux · macOS · PowerShell · Homelab · Local-first tools · Security checks</b></p>
 
 <p align="center">
   <a href="https://github.com/gitplots/HaltLaunch"><img src="https://img.shields.io/badge/HaltLaunch-checks%20it%20before%20you%20run%20it-0b1b2b?style=for-the-badge&logo=powershell&logoColor=2ec4b6" alt="HaltLaunch" /></a>
@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  I keep infrastructure running by day. Off the clock I build small tools that run on your own machine,<br/>
-  don't phone home, and check things before you trust them.
+  I keep infrastructure running by day. Off the clock I build small, free tools<br/>
+  that run on your own computer and keep your data there.
 </p>
 
 <br/>
@@ -20,28 +20,40 @@
   <tr>
     <td valign="top" width="55%">
       <h3><a href="https://github.com/gitplots/HaltLaunch">HaltLaunch</a></h3>
-      <b>Checks it before you run it.</b> Point it at a GitHub repo, an installer, a Python package or an AI model file, and it tells you in plain words whether something looks wrong. It also checks how locked down your PC is.
+      <b>Checks it before you run it. For Windows, Linux and macOS.</b>
       <br/><br/>
-      Read-only by default: anything that changes your PC asks you first and says what you give up. A desktop app on Windows, a terminal menu on Linux and macOS.
+      Point it at a GitHub repo, an installer, a Python package or an AI model file, and it tells you in plain words whether something looks wrong. It also checks how locked down your computer is.
+      <br/><br/>
+      Read-only by default: anything that changes your computer asks you first and says what you give up. A desktop app on Windows, and a menu in the terminal on Linux and macOS.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Windows-0b1b2b?style=flat-square&logoColor=2ec4b6" alt="Windows" />
+      <img src="https://img.shields.io/badge/Linux-0b1b2b?style=flat-square&logo=linux&logoColor=2ec4b6" alt="Linux" />
+      <img src="https://img.shields.io/badge/macOS-0b1b2b?style=flat-square&logo=apple&logoColor=2ec4b6" alt="macOS" />
       <br/><br/>
       <a href="https://github.com/gitplots/HaltLaunch"><img src="https://img.shields.io/github/stars/gitplots/HaltLaunch?style=for-the-badge&logo=github&label=Star%20it&color=2ec4b6&labelColor=0b1b2b" alt="Star HaltLaunch on GitHub" /></a>
     </td>
     <td valign="top" width="45%">
-      <b>Get it</b> (Windows PowerShell). The first line only downloads the installer so you can read it first:
+      <b>Get it on Windows</b> (PowerShell). The first line only downloads the installer so you can read it first:
       <br/><br/>
       <code>irm https://raw.githubusercontent.com/gitplots/HaltLaunch/main/install.ps1 -OutFile install.ps1</code>
       <br/><br/>
       <code>powershell -ExecutionPolicy RemoteSigned -File .\install.ps1</code>
       <br/><br/>
-      Or download the ZIP from <a href="https://github.com/gitplots/HaltLaunch/releases/latest">Releases</a>.
+      <b>Get it on Linux or macOS</b> (needs PowerShell 7). Download the <code>.tar.gz</code> from <a href="https://github.com/gitplots/HaltLaunch/releases/latest">Releases</a>, unpack it, and run <code>./start-haltlaunch.sh</code> as your normal user.
+      <br/><br/>
+      Every download is listed with its SHA-256 on the <a href="https://github.com/gitplots/HaltLaunch/releases/latest">Releases</a> page.
     </td>
   </tr>
   <tr>
     <td valign="top" width="55%">
       <h3><a href="https://github.com/gitplots/LocalProof">LocalProof</a></h3>
-      <b>A grammar checker that keeps your writing private.</b> Instant spelling and grammar checks, plus optional local AI rewrites through Ollama. Nothing you write leaves your PC.
+      <b>A grammar checker that keeps your writing private. For Windows.</b>
+      <br/><br/>
+      Instant spelling and grammar checks, plus optional local AI rewrites through Ollama. Nothing you write leaves your PC.
       <br/><br/>
       Press <code>Ctrl + Alt + G</code> in almost any app to check the text you selected.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Windows%2010%20and%2011-0b1b2b?style=flat-square&logoColor=ffb703" alt="Windows 10 and 11" />
       <br/><br/>
       <a href="https://github.com/gitplots/LocalProof"><img src="https://img.shields.io/github/stars/gitplots/LocalProof?style=for-the-badge&logo=github&label=Star%20it&color=ffb703&labelColor=0b1b2b" alt="Star LocalProof on GitHub" /></a>
     </td>
@@ -80,4 +92,4 @@
 | Report a security problem | The project's **Security** tab, then **Report a vulnerability** (please not a public issue) |
 | Support the work | The **Sponsor** button, coming soon |
 
-<p align="center"><sub>gitplots · local-first tools · checks before trust</sub></p>
+<p align="center"><sub>gitplots · free, local-first tools</sub></p>
